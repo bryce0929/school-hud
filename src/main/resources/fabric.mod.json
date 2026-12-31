@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "schoolhud",
+  "version": "${version}",
+  "name": "School HUD",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.client.SchoolHud"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
